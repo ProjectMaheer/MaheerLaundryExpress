@@ -1,20 +1,8 @@
 {
   "cleanUrls": true,
-  "redirects": [
-    {
-      "source": "/app",
-      "destination": "https://script.google.com/macros/s/AKfycbyph7A1azr-VKk2_YoGlj4e33g7ezy556M84JBmpuv7ryNSClOSyak2fkwa-nXplz-I/exec",
-      "permanent": false
-    },
-    {
-      "source": "/lacak",
-      "destination": "https://script.google.com/macros/s/AKfycbyph7A1azr-VKk2_YoGlj4e33g7ezy556M84JBmpuv7ryNSClOSyak2fkwa-nXplz-I/exec?mode=lacak",
-      "permanent": false
-    },
-    {
-      "source": "/booking",
-      "destination": "https://script.google.com/macros/s/AKfycbyph7A1azr-VKk2_YoGlj4e33g7ezy556M84JBmpuv7ryNSClOSyak2fkwa-nXplz-I/exec?mode=booking",
-      "permanent": false
-    }
+  "rewrites": [
+    { "source": "/app", "destination": "/app.html" },
+    { "source": "/lacak", "destination": "/app.html" },
+    { "source": "/booking", "destination": "/app.html" }
   ]
 }
