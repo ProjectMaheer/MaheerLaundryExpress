@@ -1,6 +1,6 @@
 {
   "cleanUrls": true,
-  "redirects": [
+  [
     {
       "source": "/booking",
       "destination": "https://script.google.com/macros/s/AKfycbyph7A1azr-VKk2_YoGlj4e33g7ezy556M84JBmpuv7ryNSClOSyak2fkwa-nXplz-I/exec?mode=booking",
