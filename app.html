@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Maheer Laundry Express — Sistem Manajemen & Pelacakan</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #f1f5f9; }
+    iframe {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100dvh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="clipboard-write"></iframe>
+  <script>
+    var baseUrl = "https://script.google.com/macros/s/AKfycbyph7A1azr-VKk2_YoGlj4e33g7ezy556M84JBmpuv7ryNSClOSyak2fkwa-nXplz-I/exec";
+    var path = window.location.pathname.toLowerCase();
+    var params = new URLSearchParams(window.location.search);
+
+    if (path.indexOf('/lacak') !== -1 && !params.has('mode')) {
+      params.set('mode', 'lacak');
+    } else if (path.indexOf('/booking') !== -1 && !params.has('mode')) {
+      params.set('mode', 'booking');
+    }
+
+    var queryString = params.toString();
+    document.getElementById("appFrame").src = baseUrl + (queryString ? "?" + queryString : "");
+  </script>
+</body>
+</html>
